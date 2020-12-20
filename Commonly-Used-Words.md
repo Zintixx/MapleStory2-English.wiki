@@ -9,3 +9,10 @@ This page serves as a look-up commonly used words to translate from Korean to En
 
 한벌 = Suit
 
+
+## Item Grades
+엑설런트 = Epic
+
+레전더리 = Legendary
+
+에픽 = Ascendant
